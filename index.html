@@ -26,7 +26,7 @@ body{margin:0;font:1.0625rem/1.65 var(--body);color:var(--ink);background:var(--
 img{max-width:100%;display:block}
 a{color:var(--blue)}
 h1,h2,h3{font-family:var(--head);color:var(--navy);line-height:1.2;margin:0 0 .6em}
-h1{font-size:clamp(2.1rem,4.8vw,3.4rem);letter-spacing:-.02em;color:#fff}
+h1{font-size:1.6rem;color:var(--navy)}
 h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.01em}
 h3{font-size:1.1rem}
 p{margin:0 0 1em;max-width:66ch}
@@ -54,22 +54,25 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
 .btn.b{background:var(--blue);border-color:var(--blue);color:#fff;justify-content:center}
 .btn.b:hover{background:var(--navy);border-color:var(--navy)}
 
-#home{background:linear-gradient(160deg,var(--navy),var(--navy2));padding:60px 0 0;color:#c9d5ec}
+#home{background:#fff;padding:40px 0 0;color:var(--ink)}
 .hero-grid{display:grid;grid-template-columns:35fr 65fr;gap:36px;align-items:center}
-.hero-txt h1{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.25;margin-bottom:.5em}
+.hero-txt h1{font-size:1.5rem;line-height:1.3;margin-bottom:.5em}
 .hero-txt .lede{font-size:1rem;margin-bottom:.8em}
+.hero-txt .role{color:var(--muted);font-weight:500}
 .hero-txt .role{font-size:.95rem}
 .hero-txt .btns{margin-top:18px}
-.hero-txt .btn{padding:11px 18px;font-size:.95rem}
-.role{color:var(--gold);font-weight:600;margin-bottom:12px}
-#home .lede{color:#c9d5ec}
-.hero-img{border-radius:16px;overflow:hidden;box-shadow:0 26px 60px -20px rgba(0,0,0,.6);animation:rise .9s ease both}
+.hero-txt .btn{padding:9px 16px;font-size:.95rem;border-radius:6px}
+#home .btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
+#home .btn.o{color:var(--blue);border-color:var(--blue)}
+.role{margin-bottom:8px}
+#home .lede{color:var(--ink)}
+.hero-img{border-radius:6px;overflow:hidden}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid #2b4268}
-.stats div{padding:26px 8px;text-align:center;border-right:1px solid #2b4268}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1px solid var(--line)}
+.stats div{padding:20px 8px;text-align:center;border-right:1px solid var(--line)}
 .stats div:last-child{border-right:0}
-.stats b{display:block;font:700 2rem var(--head);color:var(--gold)}
-.stats span{color:#c9d5ec}
+.stats b{display:block;font:600 1.5rem var(--head);color:var(--navy)}
+.stats span{color:var(--muted)}
 
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
 .about-img{border-radius:16px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(11,27,51,.55)}
@@ -160,7 +163,7 @@ footer.site img{height:54px;margin:0 auto 12px;background:#fff;border-radius:8px
 .about-img{max-width:420px}
 .stats{grid-template-columns:1fr 1fr}
 .stats div:nth-child(2){border-right:0}
-.stats div:nth-child(-n+2){border-bottom:1px solid #2b4268}
+.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
 .menu{display:block}
 nav{position:absolute;left:0;right:0;top:66px;background:var(--navy);display:none}
 nav.open{display:block}
@@ -199,9 +202,9 @@ section{padding:60px 0}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-txt">
-        <p class="role">Digital Marketer · SEO Consultant · Web Developer</p>
-        <h1>Get found on Google. Turn attention into enquiries and sales.</h1>
-        <p class="lede">I'm Nouman Ahmad. For 8 years I've helped businesses rank on Google, advertise on Meta and Google Ads, and grow their social pages. Your website, traffic and content stay with one person who understands all of them.</p>
+        <p class="role">Digital Marketer, SEO Consultant and Web Developer</p>
+        <h1>Nouman Ahmad</h1>
+        <p class="lede">I have 8 years of experience helping businesses rank on Google, run Meta and Google Ads, and grow their social media pages. Your website, traffic and content are handled by one person.</p>
         <div class="btns">
           <a class="btn p" href="#case-studies">View my case studies</a>
           <a class="btn o" href="https://wa.me/923451589248?text=Hi%20Nouman%2C%20I%27d%20like%20to%20book%20a%20free%20Zoom%20call." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Book a free call</a>
