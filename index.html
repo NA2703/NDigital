@@ -19,7 +19,7 @@
 {"@context":"https://schema.org","@graph":[{"@type":"Person","name":"Nouman Ahmad","url":"https://ndigital.vercel.app/","image":"https://ndigital.vercel.app/assets/img/profile/perosnal_photo.png","jobTitle":"Digital Marketer","worksFor":{"@type":"Organization","name":"N Digital"},"sameAs":["https://www.linkedin.com/in/noumanahmadconsultant","https://github.com/NA2703","https://wa.me/923451589248"]},{"@type":"WebSite","name":"N Digital","url":"https://ndigital.vercel.app/"}]}
 </script>
 <style>
-:root{--navy:#0b1b33;--navy2:#13294b;--blue:#2f63e6;--sky:#dfe8fd;--gold:#e0b04a;--ink:#1b2433;--muted:#566074;--bg:#fff;--alt:#f3f5fa;--line:#dbe1ee;--green:#17795a;--head:'Sora',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
+:root{--navy:#123a9c;--navy2:#0f2f80;--blue:#1d4ed8;--sky:#e3ebfd;--gold:#a9c4ff;--ink:#1e3a6e;--muted:#4a5f8a;--bg:#fff;--alt:#f2f6fe;--line:#d5def3;--green:#17795a;--head:'Sora',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;font:1.0625rem/1.65 var(--body);color:var(--ink);background:var(--bg)}
@@ -30,49 +30,44 @@ h1{font-size:1.6rem;color:var(--navy)}
 h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.01em}
 h3{font-size:1.1rem}
 p{margin:0 0 1em;max-width:66ch}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wrap{width:min(1120px,92%);margin-inline:auto}
 section{padding:84px 0}
 .alt{background:var(--alt)}
 .lede{color:var(--muted);font-size:1.15rem}
 .sec-head{margin-bottom:36px}
 
-header{position:sticky;top:0;z-index:50;background:rgba(11,27,51,.96);backdrop-filter:blur(8px)}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:66px}
-.bar img{height:42px;width:auto;background:#fff;border-radius:6px;padding:3px 8px}
+.bar img{height:42px;width:auto}
 nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;color:#d5def0;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
-nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
-.menu{display:none;background:none;border:0;font-size:1.8rem;color:#fff;cursor:pointer}
+nav a{text-decoration:none;color:var(--navy);font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{color:var(--blue);border-color:var(--blue)}
+.menu{display:none;background:none;border:0;font-size:1.8rem;color:var(--navy);cursor:pointer}
 
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:8px;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font:600 1rem var(--body)}
-.btn.p{background:var(--gold);color:var(--navy)}
-.btn.p:hover{background:#f0c565;border-color:#f0c565}
-.btn.o{background:transparent;color:#fff;border-color:#5d7399}
-.btn.o:hover{border-color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:8px;text-decoration:none;border:2px solid var(--blue);cursor:pointer;font:600 1rem var(--body)}
+.btn.p{background:var(--blue);color:#fff}
+.btn.p:hover{background:var(--navy);border-color:var(--navy)}
+.btn.o{background:transparent;color:var(--blue)}
+.btn.o:hover{background:var(--sky)}
 .btn.b{background:var(--blue);border-color:var(--blue);color:#fff;justify-content:center}
 .btn.b:hover{background:var(--navy);border-color:var(--navy)}
 
-#home{background:#fff;padding:40px 0 0;color:var(--ink)}
-.hero-grid{display:grid;grid-template-columns:35fr 65fr;gap:36px;align-items:center}
-.hero-txt h1{font-size:1.5rem;line-height:1.3;margin-bottom:.5em}
-.hero-txt .lede{font-size:1rem;margin-bottom:.8em}
-.hero-txt .role{color:var(--muted);font-weight:500}
-.hero-txt .role{font-size:.95rem}
-.hero-txt .btns{margin-top:18px}
-.hero-txt .btn{padding:9px 16px;font-size:.95rem;border-radius:6px}
-#home .btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
-#home .btn.o{color:var(--blue);border-color:var(--blue)}
-.role{margin-bottom:8px}
-#home .lede{color:var(--ink)}
-.hero-img{border-radius:6px;overflow:hidden}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1px solid var(--line)}
-.stats div{padding:20px 8px;text-align:center;border-right:1px solid var(--line)}
-.stats div:last-child{border-right:0}
-.stats b{display:block;font:600 1.5rem var(--head);color:var(--navy)}
-.stats span{color:var(--muted)}
+#home{background:#fff;padding:48px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero-img img{width:100%;height:auto}
+.hero-txt h1{font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.2;color:var(--navy);margin-bottom:.35em}
+.typed{font:600 clamp(1.5rem,2.8vw,2.2rem)/1.3 var(--head);color:var(--blue);margin:0 0 18px;min-height:1.4em}
+.caret{display:inline-block;width:3px;height:1.1em;margin-left:3px;vertical-align:-.15em;background:var(--blue);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-txt .lede{font-size:1.05rem;color:var(--ink)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:26px}
+.hero-stats div{display:flex;align-items:center;gap:14px}
+.hero-stats i{font-size:2rem;color:var(--blue)}
+.hero-stats b{display:block;font:600 1.4rem var(--head);color:var(--navy)}
+.hero-stats span{color:var(--muted)}
+.hero-txt .btn{padding:10px 18px;font-size:.95rem;border-radius:6px}
 
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
 .about-img{border-radius:16px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(11,27,51,.55)}
@@ -92,7 +87,7 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
 .mk span{color:var(--muted)}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;padding:0;list-style:none;margin:0}
 .steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--gold);font:600 .9rem var(--head);margin-bottom:10px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font:600 .9rem var(--head);margin-bottom:10px}
 .steps b{display:block;font:600 1rem var(--head);color:var(--navy)}
 .steps span{color:var(--muted)}
 
@@ -136,11 +131,11 @@ dialog#lb .x{position:absolute;right:6px;top:6px;border:0;border-radius:50%;widt
 
 .t-box{background:#fff;border:1px dashed var(--blue);border-radius:12px;padding:30px;max-width:740px}
 
-.cta{background:var(--navy);color:#c9d5ec}
+.cta{background:var(--blue);color:#e6eeff}
 .cta h2{color:#fff}
 .cta-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
-.cta-list div{border:1px solid #2b4268;border-radius:10px;padding:18px}
-.cta-list b{display:block;color:var(--gold);font:600 1rem var(--head)}
+.cta-list div{border:1px solid #6d92f0;border-radius:10px;padding:18px}
+.cta-list b{display:block;color:#fff;font:600 1rem var(--head)}
 .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
 .ci{list-style:none;padding:0;margin:24px 0}
 .ci li{display:flex;gap:14px;margin-bottom:14px}
@@ -151,21 +146,19 @@ input,textarea{width:100%;padding:12px 14px;border:1px solid #b9c3d8;border-radi
 input:focus,textarea:focus{border-color:var(--blue);outline:3px solid var(--sky)}
 #form-status{font-weight:600;min-height:1.5em}
 
-footer.site{background:#071226;color:#aebbd4;padding:38px 0;text-align:center}
+footer.site{background:var(--navy);color:#dbe6ff;padding:38px 0;text-align:center}
 footer.site img{height:54px;margin:0 auto 12px;background:#fff;border-radius:8px;padding:6px 14px}
 .soc{display:flex;gap:18px;justify-content:center;margin:12px 0}
 .soc a{color:#fff;font-size:1.4rem}
-.top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:1.6rem;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s}
+.top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:1.6rem;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s}
 .top.show{opacity:1;pointer-events:auto}
 
 @media(max-width:900px){
 .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero-grid{gap:28px}
 .about-img{max-width:420px}
-.stats{grid-template-columns:1fr 1fr}
-.stats div:nth-child(2){border-right:0}
-.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
 .menu{display:block}
-nav{position:absolute;left:0;right:0;top:66px;background:var(--navy);display:none}
+nav{position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);display:none}
 nav.open{display:block}
 nav ul{flex-direction:column;gap:0;padding:8px 4%}
 nav a{display:block;padding:12px 0}
@@ -199,26 +192,22 @@ section{padding:60px 0}
 <main>
 
 <section id="home">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div class="hero-txt">
-        <p class="role">Digital Marketer, SEO Consultant and Web Developer</p>
-        <h1>Nouman Ahmad</h1>
-        <p class="lede">I have 8 years of experience helping businesses rank on Google, run Meta and Google Ads, and grow their social media pages. Your website, traffic and content are handled by one person.</p>
-        <div class="btns">
-          <a class="btn p" href="#case-studies">View my case studies</a>
-          <a class="btn o" href="https://wa.me/923451589248?text=Hi%20Nouman%2C%20I%27d%20like%20to%20book%20a%20free%20Zoom%20call." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Book a free call</a>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="assets/img/profile/destop_2.png" alt="Nouman Ahmad at his desk in the NDigital office" width="1672" height="941">
-      </div>
+  <div class="wrap hero-grid">
+    <div class="hero-img">
+      <img src="assets/img/profile/destop_2.png" alt="Nouman Ahmad at his desk in the NDigital office" width="1672" height="941">
     </div>
-    <div class="stats">
-      <div><b>8+</b><span>Years of experience</span></div>
-      <div><b>7</b><span>Live client projects</span></div>
-      <div><b>3</b><span>Markets served</span></div>
-      <div><b>5</b><span>Marketing channels</span></div>
+    <div class="hero-txt">
+      <h1>Nouman Ahmad<br>Digital Marketer &amp;</h1>
+      <p class="typed" aria-live="off"><span id="typed">Web Developer</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lede">I have 8 years of experience helping businesses rank on Google, run Meta and Google Ads, and grow their social media pages. Your website, traffic and content are handled by one person.</p>
+      <div class="hero-stats">
+        <div><i class="bi bi-calendar-check"></i><p style="margin:0"><b>8+</b><span>Years of experience</span></p></div>
+        <div><i class="bi bi-briefcase"></i><p style="margin:0"><b>7</b><span>Live client projects</span></p></div>
+      </div>
+      <div class="btns">
+        <a class="btn p" href="#case-studies">View my case studies</a>
+        <a class="btn o" href="https://wa.me/923451589248?text=Hi%20Nouman%2C%20I%27d%20like%20to%20book%20a%20free%20Zoom%20call." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Book a free call</a>
+      </div>
     </div>
   </div>
 </section>
@@ -331,7 +320,7 @@ section{padding:60px 0}
 <section id="contact" class="cta">
   <div class="wrap">
     <h2>Let's talk about your business</h2>
-    <p class="lede" style="color:#c9d5ec">Book a free Zoom call. We'll go through your product or service, your customers and your goals, and decide which channel will bring results first.</p>
+    <p class="lede" style="color:#e6eeff">Book a free Zoom call. We'll go through your product or service, your customers and your goals, and decide which channel will bring results first.</p>
     <div class="cta-list">
       <div><b>SEO</b>Rank on Google and bring in steady organic traffic.</div>
       <div><b>Meta Ads</b>Facebook and Instagram ads for sales and enquiries.</div>
@@ -340,11 +329,11 @@ section{padding:60px 0}
     </div>
     <div class="contact-grid">
       <div>
-        <p style="color:#c9d5ec">Not sure which one you need? That's what the call is for. I'll tell you honestly what fits your product and budget.</p>
+        <p style="color:#e6eeff">Not sure which one you need? That's what the call is for. I'll tell you honestly what fits your product and budget.</p>
         <ul class="ci" style="color:#fff">
-          <li><i class="bi bi-envelope-at" style="color:var(--gold)"></i><a style="color:#fff" href="mailto:iamnoumanahmad27@gmail.com">iamnoumanahmad27@gmail.com</a></li>
-          <li><i class="bi bi-whatsapp" style="color:var(--gold)"></i><a style="color:#fff" href="https://wa.me/923451589248?text=Hi%20Nouman%2C%20I%27d%20like%20to%20book%20a%20free%20Zoom%20call." target="_blank" rel="noopener">+92 345 1589248</a></li>
-          <li><i class="bi bi-globe2" style="color:var(--gold)"></i><a style="color:#fff" href="https://ndigital.vercel.app/">ndigital.vercel.app</a></li>
+          <li><i class="bi bi-envelope-at" style="color:#fff"></i><a style="color:#fff" href="mailto:iamnoumanahmad27@gmail.com">iamnoumanahmad27@gmail.com</a></li>
+          <li><i class="bi bi-whatsapp" style="color:#fff"></i><a style="color:#fff" href="https://wa.me/923451589248?text=Hi%20Nouman%2C%20I%27d%20like%20to%20book%20a%20free%20Zoom%20call." target="_blank" rel="noopener">+92 345 1589248</a></li>
+          <li><i class="bi bi-globe2" style="color:#fff"></i><a style="color:#fff" href="https://ndigital.vercel.app/">ndigital.vercel.app</a></li>
         </ul>
       </div>
       <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -388,6 +377,21 @@ const links=[...nav.querySelectorAll('a')],top=document.getElementById('top');
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('main section').forEach(s=>io.observe(s));
 addEventListener('scroll',()=>top.classList.toggle('show',scrollY>600),{passive:true});
+// typing animation
+(function(){
+  const el=document.getElementById('typed'),words=['Web Developer','SEO Expert','Social Media Management'];
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=words.join(', ');document.querySelector('.caret').style.display='none';return}
+  let w=0,c=0,del=false;
+  (function tick(){
+    const word=words[w];
+    el.textContent=word.slice(0,c);
+    let t=del?45:90;
+    if(!del&&c===word.length){del=true;t=1400}
+    else if(del&&c===0){del=false;w=(w+1)%words.length;t=350}
+    else c+=del?-1:1;
+    setTimeout(tick,t);
+  })();
+})();
 // case study filter
 const fb=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.cs');
 fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));cards.forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f)}));
