@@ -55,7 +55,8 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
 .btn.b:hover{background:var(--navy);border-color:var(--navy)}
 
 #home{background:linear-gradient(160deg,var(--navy),var(--navy2));padding:60px 0 0;color:#c9d5ec}
-.hero-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:36px}
+.hero-txt{max-width:780px}
 .role{color:var(--gold);font-weight:600;margin-bottom:12px}
 #home .lede{color:#c9d5ec}
 .hero-img{border-radius:16px;overflow:hidden;box-shadow:0 26px 60px -20px rgba(0,0,0,.6);animation:rise .9s ease both}
@@ -94,6 +95,14 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
 .cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
 .cs{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
 .cs[hidden]{display:none}
+.cs-grid{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+.pc{padding:0;overflow:hidden;margin:0}
+.pc button{display:block;width:100%;padding:0;border:0;background:var(--alt);cursor:zoom-in}
+.pc img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:top}
+.pc figcaption{padding:16px 18px}
+.pc figcaption b{display:block;font:600 1.1rem var(--head);color:var(--navy)}
+.pc figcaption span{color:var(--muted);font-size:.95rem}
+
 .cs-top{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .cs-top span{background:var(--sky);color:var(--navy);font-weight:600;font-size:.85rem;padding:3px 10px;border-radius:999px}
 .cs h3{margin-bottom:8px;font-size:1.25rem}
@@ -155,7 +164,7 @@ nav ul{flex-direction:column;gap:0;padding:8px 4%}
 nav a{display:block;padding:12px 0}
 section{padding:60px 0}
 .mk div{border-right:0;border-bottom:1px solid var(--line)}
-.cs-grid,.shots{grid-template-columns:1fr}
+.cs-grid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-img{animation:none}}
 </style>
@@ -172,7 +181,6 @@ section{padding:60px 0}
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#case-studies">Case studies</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -186,7 +194,7 @@ section{padding:60px 0}
 <section id="home">
   <div class="wrap">
     <div class="hero-grid">
-      <div>
+      <div class="hero-txt">
         <p class="role">Digital Marketer · SEO Consultant · Web Developer</p>
         <h1>Get found on Google. Turn attention into enquiries and sales.</h1>
         <p class="lede">I'm Nouman Ahmad. For 8 years I've helped businesses rank on Google, advertise on Meta and Google Ads, and grow their social pages. Your website, traffic and content stay with one person who understands all of them.</p>
@@ -201,7 +209,7 @@ section{padding:60px 0}
     </div>
     <div class="stats">
       <div><b>8+</b><span>Years of experience</span></div>
-      <div><b>10</b><span>Live case studies</span></div>
+      <div><b>7</b><span>Live client projects</span></div>
       <div><b>3</b><span>Markets served</span></div>
       <div><b>5</b><span>Marketing channels</span></div>
     </div>
@@ -274,47 +282,25 @@ section{padding:60px 0}
   <div class="wrap">
     <div class="sec-head">
       <h2>Case studies</h2>
-      <p class="lede">Real client accounts. Numbers come straight from Google Search Console, Google Business Profile, Meta Ads Manager, Google Ads and Facebook.</p>
+      <p class="lede">Real client accounts, straight from Google Search Console, Google Business Profile, Meta Ads Manager and Facebook. Select an image to enlarge it.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter case studies">
-      <button type="button" data-f="all" aria-pressed="true">All 10</button>
+      <button type="button" data-f="all" aria-pressed="true">All</button>
       <button type="button" data-f="seo" aria-pressed="false">SEO and local SEO</button>
       <button type="button" data-f="ads" aria-pressed="false">Paid ads</button>
       <button type="button" data-f="social" aria-pressed="false">Social media</button>
     </div>
     <div class="cs-grid">
-<article class="cs" data-cat="seo"><div class="cs-top"><span>Pakistan</span><span>SEO · eCommerce</span></div><h3>zainstore.pk</h3><p>Organic growth for an online store. Daily clicks grew from about 35-40 in late August to 150+ at the peak.</p><ul class="met"><li><b>5.31K</b><span>clicks</span></li><li><b>99.9K</b><span>impressions</span></li><li><b>5.3%</b><span>avg CTR</span></li><li><b>7</b><span>avg position</span></li></ul><small>Source: Google Search Console, last 3 months to 20 Nov 2026</small></article>
-<article class="cs" data-cat="seo"><div class="cs-top"><span>United Kingdom</span><span>SEO · Printing services</span></div><h3>printingzones.co.uk</h3><p>Impressions rose from about 200 a day in late August to about 1.2K a day in November.</p><ul class="met"><li><b>418</b><span>clicks</span></li><li><b>44.4K</b><span>impressions</span></li><li><b>0.9%</b><span>avg CTR</span></li><li><b>39.1</b><span>avg position</span></li></ul><small>Source: Google Search Console, last 3 months to 20 Nov 2026</small></article>
-<article class="cs" data-cat="seo"><div class="cs-top"><span>Pakistan</span><span>SEO · Health eCommerce</span></div><h3>haziqhealthshop.com</h3><p>Listings earn strong clicks when they appear, and daily clicks trended up through October and November.</p><ul class="met"><li><b>613</b><span>clicks</span></li><li><b>2.7K</b><span>impressions</span></li><li><b>22.7%</b><span>avg CTR</span></li><li><b>6.1</b><span>avg position</span></li></ul><small>Source: Google Search Console, 9 Sep - 20 Nov 2026</small></article>
-<article class="cs" data-cat="seo"><div class="cs-top"><span>UAE</span><span>SEO · Corporate services</span></div><h3>najoomcorp.com</h3><p>Ongoing optimization of service blog pages for UAE business-setup searches.</p><ul class="met"><li><b>1.76K</b><span>clicks</span></li><li><b>282K</b><span>impressions</span></li><li><b>0.6%</b><span>avg CTR</span></li><li><b>26</b><span>avg position</span></li></ul><small>Source: Google Search Console, last 16 months to 20 Nov 2026</small></article>
-<article class="cs" data-cat="seo"><div class="cs-top"><span>SEO</span></div><h3>The Princess Choice</h3><p>Search performance for theprincesschoice.com, with a clear click spike at the end of October.</p><ul class="met"><li><b>1.18K</b><span>clicks</span></li><li><b>59.8K</b><span>impressions</span></li><li><b>2%</b><span>avg CTR</span></li><li><b>7.6</b><span>avg position</span></li></ul><small>Source: Google Search Console, last 3 months to 20 Nov 2026</small></article>
-<article class="cs" data-cat="seo"><div class="cs-top"><span>United Kingdom</span><span>Local SEO · Hospitality</span></div><h3>Cornerstones Guest House</h3><p>Google Business Profile optimization plus room-focused blog content for local and travel searches.</p><ul class="met"><li><b>2,562</b><span>profile interactions</span></li><li><b>+89.4%</b><span>vs Jun-Oct 2025</span></li><li><b>450-600</b><span>per month</span></li><li><b>5 months</b><span>Jun - Oct 2026</span></li></ul><small>Source: Google Business Profile, Jun - Oct 2026</small></article>
-<article class="cs" data-cat="ads"><div class="cs-top"><span>Pakistan</span><span>Meta Ads · Facebook & Instagram</span></div><h3>Haziq Health Shop</h3><p>Messaging, reach and website-purchase campaigns, with budget moved toward the winning ads.</p><ul class="met"><li><b>Rs169.6K</b><span>spent, 30 days</span></li><li><b>2.15M</b><span>impressions</span></li><li><b>988.6K</b><span>people reached</span></li><li><b>72</b><span>campaigns</span></li></ul><small>Source: Meta Ads Manager, 23 Oct - 21 Nov 2026</small></article>
-<article class="cs" data-cat="ads"><div class="cs-top"><span>United Kingdom</span><span>Google Ads · Search</span></div><h3>Printing Zones</h3><p>Search campaign "PZ Sale Ad" on a GBP 15 daily budget, now expanding keywords and audiences.</p><ul class="met"><li><b>Enabled</b><span>status</span></li><li><b>GBP 15</b><span>per day</span></li><li><b>70.4%</b><span>optimization score</span></li><li><b>Search</b><span>campaign type</span></li></ul><small>Source: Google Ads, 13 - 19 Nov 2026</small></article>
-<article class="cs" data-cat="social"><div class="cs-top"><span>Pakistan</span><span>Social media · Organic</span></div><h3>Haziq Industries</h3><p>A Facebook page managed through Meta Business Suite with regular posts and reels in Urdu and English.</p><ul class="met"><li><b>25K</b><span>followers</span></li><li><b>Posts</b><span>regular</span></li><li><b>Reels</b><span>video</span></li><li><b>Urdu + English</b><span>bilingual</span></li></ul><small>Source: Facebook Page, Manage Page view</small></article>
-<article class="cs" data-cat="social"><div class="cs-top"><span>Pakistan</span><span>Social media · Post design</span></div><h3>Haziq Health Shop</h3><p>Herbal Wellness Kit post with a clear price, free-delivery badge, Urdu headline and Shop Now button.</p><ul class="met"><li><b>Rs. 3,020</b><span>offer price</span></li><li><b>Free</b><span>home delivery</span></li><li><b>Urdu</b><span>headline</span></li><li><b>Shop Now</b><span>call to action</span></li></ul><small>Source: Facebook post, published 15 October</small></article>
-    </div>
-    <p class="note">Want to see the full screenshots for any project? <a href="https://wa.me/923451589248" target="_blank" rel="noopener">Message me on WhatsApp</a>, or see the screenshots in the portfolio below.</p>
-  </div>
-</section>
-
-<section id="portfolio">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Portfolio</h2>
-      <p class="lede">Screenshots from the live accounts behind the case studies. Select any image to enlarge it.</p>
-    </div>
-    <div class="shots">
-<figure><button type="button" data-src="assets/img/portfolio/zainstore-seo.webp" data-cap="zainstore.pk: Search Console performance, last 3 months" aria-label="Enlarge: zainstore.pk, Search Console performance, last 3 months"><img src="assets/img/portfolio/zainstore-seo.webp" alt="zainstore.pk: Search Console performance, last 3 months" loading="lazy" width="1400"></button><figcaption><b>zainstore.pk</b><span>Search Console performance, last 3 months</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/zainstore-crawl-stats.webp" data-cap="zainstore.pk: Search Console crawl stats: no host problems in 90 days" aria-label="Enlarge: zainstore.pk, Search Console crawl stats: no host problems in 90 days"><img src="assets/img/portfolio/zainstore-crawl-stats.webp" alt="zainstore.pk: Search Console crawl stats: no host problems in 90 days" loading="lazy" width="1400"></button><figcaption><b>zainstore.pk</b><span>Search Console crawl stats: no host problems in 90 days</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/zainstore-website.webp" data-cap="zainstore.pk: The online store homepage" aria-label="Enlarge: zainstore.pk, The online store homepage"><img src="assets/img/portfolio/zainstore-website.webp" alt="zainstore.pk: The online store homepage" loading="lazy" width="1400"></button><figcaption><b>zainstore.pk</b><span>The online store homepage</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/printingzones-seo.webp" data-cap="printingzones.co.uk: Search Console performance, last 3 months" aria-label="Enlarge: printingzones.co.uk, Search Console performance, last 3 months"><img src="assets/img/portfolio/printingzones-seo.webp" alt="printingzones.co.uk: Search Console performance, last 3 months" loading="lazy" width="1400"></button><figcaption><b>printingzones.co.uk</b><span>Search Console performance, last 3 months</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/haziqhealthshop-seo.webp" data-cap="haziqhealthshop.com: Search Console performance" aria-label="Enlarge: haziqhealthshop.com, Search Console performance"><img src="assets/img/portfolio/haziqhealthshop-seo.webp" alt="haziqhealthshop.com: Search Console performance" loading="lazy" width="1400"></button><figcaption><b>haziqhealthshop.com</b><span>Search Console performance</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/najoomcorp-seo.webp" data-cap="najoomcorp.com: Search Console performance, 16 months" aria-label="Enlarge: najoomcorp.com, Search Console performance, 16 months"><img src="assets/img/portfolio/najoomcorp-seo.webp" alt="najoomcorp.com: Search Console performance, 16 months" loading="lazy" width="1400"></button><figcaption><b>najoomcorp.com</b><span>Search Console performance, 16 months</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/princess-choice-seo.webp" data-cap="The Princess Choice: Search Console performance, last 3 months" aria-label="Enlarge: The Princess Choice, Search Console performance, last 3 months"><img src="assets/img/portfolio/princess-choice-seo.webp" alt="The Princess Choice: Search Console performance, last 3 months" loading="lazy" width="1400"></button><figcaption><b>The Princess Choice</b><span>Search Console performance, last 3 months</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/cornerstones-gbp.webp" data-cap="Cornerstones Guest House: Google Business Profile performance" aria-label="Enlarge: Cornerstones Guest House, Google Business Profile performance"><img src="assets/img/portfolio/cornerstones-gbp.webp" alt="Cornerstones Guest House: Google Business Profile performance" loading="lazy" width="1400"></button><figcaption><b>Cornerstones Guest House</b><span>Google Business Profile performance</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/haziq-meta-ads.webp" data-cap="Haziq Health Shop: Meta Ads Manager campaigns, last 30 days" aria-label="Enlarge: Haziq Health Shop, Meta Ads Manager campaigns, last 30 days"><img src="assets/img/portfolio/haziq-meta-ads.webp" alt="Haziq Health Shop: Meta Ads Manager campaigns, last 30 days" loading="lazy" width="1400"></button><figcaption><b>Haziq Health Shop</b><span>Meta Ads Manager campaigns, last 30 days</span></figcaption></figure>
-<figure><button type="button" data-src="assets/img/portfolio/haziq-facebook-page.webp" data-cap="Haziq Industries: Facebook page with 25K followers" aria-label="Enlarge: Haziq Industries, Facebook page with 25K followers"><img src="assets/img/portfolio/haziq-facebook-page.webp" alt="Haziq Industries: Facebook page with 25K followers" loading="lazy" width="1400"></button><figcaption><b>Haziq Industries</b><span>Facebook page with 25K followers</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/zainstore-seo.webp" data-cap="zainstore.pk" aria-label="Enlarge screenshot: zainstore.pk"><img src="assets/img/portfolio/zainstore-seo.webp" alt="zainstore.pk performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>zainstore.pk</b><span>Pakistan · SEO · eCommerce</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/zainstore-crawl-stats.webp" data-cap="zainstore.pk crawl stats" aria-label="Enlarge screenshot: zainstore.pk crawl stats"><img src="assets/img/portfolio/zainstore-crawl-stats.webp" alt="zainstore.pk crawl stats performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>zainstore.pk crawl stats</b><span>Pakistan · Technical SEO</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/zainstore-website.webp" data-cap="zainstore.pk website" aria-label="Enlarge screenshot: zainstore.pk website"><img src="assets/img/portfolio/zainstore-website.webp" alt="zainstore.pk website performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>zainstore.pk website</b><span>Pakistan · eCommerce store</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/printingzones-seo.webp" data-cap="printingzones.co.uk" aria-label="Enlarge screenshot: printingzones.co.uk"><img src="assets/img/portfolio/printingzones-seo.webp" alt="printingzones.co.uk performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>printingzones.co.uk</b><span>United Kingdom · SEO · Printing</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/haziqhealthshop-seo.webp" data-cap="haziqhealthshop.com" aria-label="Enlarge screenshot: haziqhealthshop.com"><img src="assets/img/portfolio/haziqhealthshop-seo.webp" alt="haziqhealthshop.com performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>haziqhealthshop.com</b><span>Pakistan · SEO · Health eCommerce</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/najoomcorp-seo.webp" data-cap="najoomcorp.com" aria-label="Enlarge screenshot: najoomcorp.com"><img src="assets/img/portfolio/najoomcorp-seo.webp" alt="najoomcorp.com performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>najoomcorp.com</b><span>UAE · SEO · Corporate services</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/princess-choice-seo.webp" data-cap="The Princess Choice" aria-label="Enlarge screenshot: The Princess Choice"><img src="assets/img/portfolio/princess-choice-seo.webp" alt="The Princess Choice performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>The Princess Choice</b><span>SEO</span></figcaption></figure>
+<figure class="cs pc" data-cat="seo"><button type="button" data-src="assets/img/portfolio/cornerstones-gbp.webp" data-cap="Cornerstones Guest House" aria-label="Enlarge screenshot: Cornerstones Guest House"><img src="assets/img/portfolio/cornerstones-gbp.webp" alt="Cornerstones Guest House performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>Cornerstones Guest House</b><span>United Kingdom · Local SEO · Hospitality</span></figcaption></figure>
+<figure class="cs pc" data-cat="ads"><button type="button" data-src="assets/img/portfolio/haziq-meta-ads.webp" data-cap="Haziq Health Shop" aria-label="Enlarge screenshot: Haziq Health Shop"><img src="assets/img/portfolio/haziq-meta-ads.webp" alt="Haziq Health Shop performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>Haziq Health Shop</b><span>Pakistan · Meta Ads</span></figcaption></figure>
+<figure class="cs pc" data-cat="social"><button type="button" data-src="assets/img/portfolio/haziq-facebook-page.webp" data-cap="Haziq Industries" aria-label="Enlarge screenshot: Haziq Industries"><img src="assets/img/portfolio/haziq-facebook-page.webp" alt="Haziq Industries performance screenshot" loading="lazy" width="1400" height="700"></button><figcaption><b>Haziq Industries</b><span>Pakistan · Social media</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -400,7 +386,7 @@ const fb=document.querySelectorAll('.filters button'),cards=document.querySelect
 fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));cards.forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f)}));
 // portfolio lightbox
 const lb=document.getElementById('lb');
-document.querySelectorAll('.shots button').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.src;lb.querySelector('img').alt=b.dataset.cap;lb.querySelector('p').textContent=b.dataset.cap;lb.showModal()}));
+document.querySelectorAll('.pc button').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.src;lb.querySelector('img').alt=b.dataset.cap;lb.querySelector('p').textContent=b.dataset.cap;lb.showModal()}));
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('x'))lb.close()});
 // contact form
 document.getElementById('contact-form').addEventListener('submit',async e=>{
